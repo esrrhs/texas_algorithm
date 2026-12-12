@@ -1,9 +1,9 @@
 module github.com/esrrhs/texas_algorithm/go
 
-go 1.24
+go 1.25
 
 require (
-	github.com/klauspost/compress v1.18.7
+	github.com/klauspost/compress v1.20.2
 	modernc.org/sqlite v1.29.10
 )
 
